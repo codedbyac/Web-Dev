@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us</title>
+  <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+
+<div class="main">
+  <div class="form">
+    <h1 class="l1"><b>CONTACT US</b></h1>
+    <form action="submit.html" method="post">
+
+      <!-- Row with Name and Email side by side -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullname">Full Name:</label><br>
+          <input type="text" id="fullname" name="fullname" placeholder="Name" class="input" required><br>
+
+          <label for="CONTACT">Phone Number</label><br>
+          <input type="tel" name="phone" id="phone" placeholder="xxx-xxx-xxx-x" class="input" inputmode="numeric"><br>
+
+          <label for="Department">Department:</label><br>
+          <input type="Department" name="Department" class="input"><br>
+
+           <label for="Department">Description of the requested media</label><br>
+          <input type="textarea" name="Department" class="input"><br>
+
+          <p>Preferred Delivery Method:</p>
+          <table>
+          <tr>
+          <td><input type="radio" id="email" name="delivery" value="email"></td>
+          <td><label for="email">Email Attachment</label></td>
+
+          </tr>
+
+            <tr>
+          <td><input type="radio" id="post" name="delivery" value="post"></td>
+          <td><label for="post">Postal Mail</label></td>
+          
+          </tr>
+
+            <tr>
+          <td><input type="radio" id="pickup" name="delivery" value="pickup"></td>
+          <td><label for="pickup">Pick Up</label></td>
+          
+          </tr>
+          </table>
+
+
+
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" placeholder="xyz@gmail.com" class="input" required><br>
+
+          <label for="company">company:</label><br>
+          <input type="company" name="company" class="input"><br>
+
+           <label for="company">Media Type:</label><br>
+          <select class="input1">
+          <option>Audio</option>
+          <option>Video</option>
+
+          </select>
+
+          <label for="Date" style="margin-top: 30px;">Date to Deliver By</label><br>
+          <input type="Date" name="Date" class="input2"><br><br>
+
+          <label for="Comment">Any Additional Comments</label><br>
+          <input type="textarea" name="Comment" class="input"><br>
+
+        </div>
+      </div>
+
+      <!-- Submit button -->
+      <div class="submit-btn-container">
+        <button type="submit">Submit</button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
